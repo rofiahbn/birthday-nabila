@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Happy Birthday, Nabila 🌸 — A digital love letter." />
+  <title>Happy Birthday, Nabila 🌸</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Lato:ital,wght@0,300;0,400;1,300&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    window.BIRTHDAY_DATA = {
+      "name": "Nabila",
+      "senderName": "Fiah",
+      "birthdayDate": "2026-05-16",
+      "messages": [
+        "To the one who makes ordinary days extraordinary...",
+        "To the girl who laughs at her own jokes...",
+        "To the dreamer, the wanderer, the light...",
+        "Today, the universe celebrates YOU. 🌸"
+      ],
+      "isToday": false
+    };
+  </script>
+</head>
+<body>
+
+<!-- CUSTOM SPARKLE CURSOR -->
+<div id="cursorSparkle" class="cursor-sparkle"></div>
+
+<!-- LOADING SCREEN -->
+<div id="loadingScreen" class="loading-screen">
+  <div class="loading-inner">
+    <div class="loading-petals">
+      <span class="petal">🌸</span>
+      <span class="petal">✨</span>
+      <span class="petal">💕</span>
+      <span class="petal">🌙</span>
+      <span class="petal">⭐</span>
+    </div>
+    <p class="loading-text">Preparing something magical for <strong>Nabila</strong>...</p>
+    <div class="loading-bar-wrap">
+      <div id="loadingBar" class="loading-bar"></div>
+    </div>
+    <p class="loading-sub">Just a moment ✨</p>
+  </div>
+</div>
+
+<!-- BACKGROUND CANVAS -->
+<canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+<!-- MUSIC TOGGLE BUTTON -->
+<button id="musicBtn" class="music-btn" aria-label="Toggle background music">
+  <span id="musicIcon" class="music-icon">🎵</span>
+  <span class="music-label">Music</span>
+</button>
+
+<!-- SECTION 1 — HERO -->
+<section id="hero" class="hero">
+  <div class="hero-content">
+    <p class="hero-date">May 16th · A Very Special Day</p>
+    <h1 class="hero-title">Happy<br /><em>Birthday</em></h1>
+    <div class="hero-subtitle">
+      <span id="typingText" class="typing-text"></span>
+      <span class="cursor-blink">|</span>
+    </div>
+    <a href="#countdown" class="scroll-cta">
+      <span>Begin the journey</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </a>
+  </div>
+  <div class="hero-decor" aria-hidden="true">
+    <div class="decor-circle c1"></div>
+    <div class="decor-circle c2"></div>
+    <div class="decor-circle c3"></div>
+  </div>
+</section>
+
+<!-- SECTION 2 — COUNTDOWN -->
+<section id="countdown" class="countdown-section">
+  <div class="section-label">⏳ The Big Day</div>
+  <h2 class="section-title">Your Birthday<br /><em>Countdown</em></h2>
+  <div class="countdown-grid" id="countdownGrid">
+    <div class="countdown-cell">
+      <span class="count-num" id="cd-days">00</span>
+      <span class="count-label">Days</span>
+    </div>
+    <div class="countdown-sep">:</div>
+    <div class="countdown-cell">
+      <span class="count-num" id="cd-hours">00</span>
+      <span class="count-label">Hours</span>
+    </div>
+    <div class="countdown-sep">:</div>
+    <div class="countdown-cell">
+      <span class="count-num" id="cd-mins">00</span>
+      <span class="count-label">Minutes</span>
+    </div>
+    <div class="countdown-sep">:</div>
+    <div class="countdown-cell">
+      <span class="count-num" id="cd-secs">00</span>
+      <span class="count-label">Seconds</span>
+    </div>
+  </div>
+  <p class="countdown-msg">Can't wait to celebrate with you 🎂</p>
+</section>
+
+<!-- SECTION 3 — GALLERY -->
+<section id="gallery" class="gallery-section">
+  <div class="section-label">📸 Memories</div>
+  <h2 class="section-title">Our Favorite<br /><em>Moments</em></h2>
+  <div class="polaroid-grid">
+
+    <div class="polaroid p1 reveal-item" style="--rot:-3deg">
+      <div class="polaroid-img">
+        <img src="assets/photo1.jpg" alt="That spring afternoon ☁️" class="polaroid-real-img" />
+      </div>
+      <p class="polaroid-caption">The cringe era 😭</p>
+    </div>
+
+    <div class="polaroid p2 reveal-item" style="--rot:2deg">
+      <div class="polaroid-img">
+        <img src="assets/photo2.jpeg" alt="When you laughed forever 😄" class="polaroid-real-img" />
+      </div>
+      <p class="polaroid-caption">Us against the world 🌸</p>
+    </div>
+
+    <div class="polaroid p3 reveal-item" style="--rot:-1.5deg">
+      <div class="polaroid-img">
+        <img src="assets/photo3.jpeg" alt="Golden hour magic ✨" class="polaroid-real-img" />
+      </div>
+      <p class="polaroid-caption">One, two, three, say cheezzz</p>
+    </div>
+
+    <div class="polaroid p4 reveal-item" style="--rot:3.5deg">
+      <div class="polaroid-img">
+        <img src="assets/photo4.jpeg" alt="First winter together 🧣" class="polaroid-real-img" />
+      </div>
+      <p class="polaroid-caption">This smile, always</p>
+    </div>
+
+    <div class="polaroid p5 reveal-item" style="--rot:-2deg">
+      <div class="polaroid-img">
+        <img src="assets/photo5.jpeg" alt="Lost in the forest 🌲" class="polaroid-real-img" />
+      </div>
+      <p class="polaroid-caption">Ready for the midnight countdown</p>
+    </div>
+
+    <div class="polaroid p6 reveal-item" style="--rot:1deg">
+      <div class="polaroid-img">
+        <img src="assets/photo6.jpeg" alt="Dancing in the kitchen 💃" class="polaroid-real-img" />
+      </div>
+      <p class="polaroid-caption">3AM energy in broad daylight</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 4 — REASONS -->
+<section id="reasons" class="reasons-section">
+  <div class="section-label">💖 Just Because</div>
+  <h2 class="section-title">Reasons You're<br /><em>Extraordinary</em></h2>
+  <div class="reasons-grid">
+
+    <div class="reason-card reveal-item" data-num="01">
+      <div class="reason-icon">🌙</div>
+      <h3>Your Midnight Thoughts</h3>
+      <p>The way you handle your overthinking at midnight so quietly, carrying storms in your head while still trying to be gentle with the world.</p>
+    </div>
+
+    <div class="reason-card reveal-item" data-num="02">
+      <div class="reason-icon">📚</div>
+      <h3>Your Curious Mind</h3>
+      <p>You ask questions about everything. You never stop wondering. That hunger for the world is endlessly beautiful.</p>
+    </div>
+
+    <div class="reason-card reveal-item" data-num="03">
+      <div class="reason-icon">🌸</div>
+      <h3>Your Kindness</h3>
+      <p>The way you respect other people — even cats — and still choose to stay cheerful in front of everyone, no matter what you're carrying inside.</p>
+    </div>
+
+    <div class="reason-card reveal-item" data-num="04">
+      <div class="reason-icon">⚡</div>
+      <h3>Your Courage</h3>
+      <p>You're scared all the time and you do it anyway. That's not just brave — that's extraordinary.</p>
+    </div>
+
+    <div class="reason-card reveal-item" data-num="05">
+      <div class="reason-icon">🎨</div>
+      <h3>How You See Beauty</h3>
+      <p>Rain on windows. Old bookshops. Stray cats. You find magic in places most people walk right past.</p>
+    </div>
+
+    <div class="reason-card reveal-item" data-num="06">
+      <div class="reason-icon">💫</div>
+      <h3>Simply: You</h3>
+      <p>Not for anything you do. Just for existing, exactly as you are, in this exact moment. That's more than enough.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 5 — PLAYLIST -->
+<section id="playlist" class="playlist-section">
+  <div class="section-label">🎧 Soundtrack</div>
+  <h2 class="section-title">Songs That<br /><em>Remind Me of You</em></h2>
+  <div class="playlist-list">
+
+    <div class="playlist-item reveal-item">
+      <span class="pl-num">01</span>
+      <div class="pl-info">
+        <strong>dorothea</strong>
+        <small>Taylor Swift</small>
+      </div>
+      <span class="pl-duration">3:46</span>
+      <div class="pl-bar"><div class="pl-fill" style="width:60%"></div></div>
+    </div>
+
+    <div class="playlist-item reveal-item">
+      <span class="pl-num">02</span>
+      <div class="pl-info">
+        <strong>Matilda</strong>
+        <small>Harry Styles</small>
+      </div>
+      <span class="pl-duration">4:05</span>
+      <div class="pl-bar"><div class="pl-fill" style="width:82%"></div></div>
+    </div>
+
+    <div class="playlist-item reveal-item">
+      <span class="pl-num">03</span>
+      <div class="pl-info">
+        <strong>Merry Christmas, i miss you</strong>
+        <small>Alex Crichton</small>
+      </div>
+      <span class="pl-duration">4:06</span>
+      <div class="pl-bar"><div class="pl-fill" style="width:45%"></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 6 — CAKE + MINI GAME -->
+<section id="cake" class="cake-section">
+  <div class="section-label">🎂 Make a Wish</div>
+  <h2 class="section-title">Blow Out the<br /><em>Candles</em></h2>
+
+  <div class="cake-container">
+    <div id="cakeInteractive" class="cake-interactive">
+      <div id="candleRow" class="candle-row">
+        <div class="candle" data-lit="true">
+          <div class="flame" id="flame1"></div>
+          <div class="candle-body c-pink"></div>
+        </div>
+        <div class="candle" data-lit="true">
+          <div class="flame" id="flame2"></div>
+          <div class="candle-body c-lav"></div>
+        </div>
+        <div class="candle" data-lit="true">
+          <div class="flame" id="flame3"></div>
+          <div class="candle-body c-blue"></div>
+        </div>
+      </div>
+      <div class="cake-tier tier-top"><span class="cake-deco">🌸 🌸 🌸</span></div>
+      <div class="cake-tier tier-mid"><span class="cake-text">Happy Birthday</span></div>
+      <div class="cake-tier tier-bot"><span class="cake-deco">💕 💕 💕</span></div>
+      <div class="cake-plate"></div>
+    </div>
+    <p id="cakeHint" class="cake-hint">🌬️ Click the candles to blow them out!</p>
+    <p id="cakeWish" class="cake-wish hidden">✨ Your wish is sent to the universe! ✨</p>
+  </div>
+
+  <div class="minigame-wrap">
+    <div class="section-label" style="margin-top:3rem">🎮 Mini Game</div>
+    <h3 class="minigame-title">Catch the Hearts!</h3>
+    <p class="minigame-desc">Tap / click the falling hearts before they disappear</p>
+    <div id="minigameBoard" class="minigame-board">
+      <div class="mg-hud">
+        <span class="mg-score-label">Score: <span id="mgScore">0</span></span>
+        <span class="mg-timer-label">Time: <span id="mgTimer">30</span>s</span>
+      </div>
+      <button id="mgStartBtn" class="mg-start-btn">Start Game 💖</button>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 7 — SURPRISE -->
+<section id="surprise" class="surprise-section">
+  <div class="section-label">🎁 The Big Reveal</div>
+  <h2 class="section-title">One Last<br /><em>Surprise</em></h2>
+  <p class="surprise-hint">You've made it to the end. There's one more thing...</p>
+
+  <button id="surpriseBtn" class="surprise-btn">
+    <span>Open Your Gift 🎀</span>
+    <div class="btn-glow"></div>
+  </button>
+
+  <div id="hiddenMessage" class="hidden-message">
+    <div class="msg-inner">
+      <div class="msg-top">✨</div>
+      <h3>A letter,</h3>
+      <p>On this day, another year ago, the world got a little brighter, because you arrived in it.</p>
+      <p>You might not always see what I see when I look at you: someone who turns ordinary days into something worth remembering. Someone who cares deeply, laughs freely, and loves without measuring.</p>
+      <p>I hope this birthday brings you every feeling you've ever given me: warmth, wonder, and the quiet knowing that you are so very loved.</p>
+      <p>Here's to you. All of you. Every chapter still to come.</p>
+      <p class="msg-sign">With all my heart, always 💌<br /><em>— Fiah</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 8 — ENDING -->
+<section id="ending" class="ending-section">
+  <canvas id="endingCanvas" class="ending-canvas"></canvas>
+  <div class="ending-content">
+    <h2 class="ending-title">Here's to<br /><em>Nabila</em> 🌟</h2>
+    <p class="ending-sub">
+      May every wish you make tonight come true.<br />
+      May every day feel as loved as you deserve.
+    </p>
+  </div>
+</section>
+
+<!-- Confetti container -->
+<div id="confettiContainer" aria-hidden="true"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
